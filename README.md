@@ -24,4 +24,4 @@ jmax eval "[[1,2],[3,4]] * [5,6]"
 
 ## Platforms
 
-JMax 0.1.18 supports macOS 12 or newer on Apple silicon and Intel, and Linux with glibc 2.39 or newer on x86-64 and ARM64. [Windows installers and portable archives](https://github.com/openIE-dev/jmax/releases/tag/v0.1.18) are available separately. To try it in a browser, open [Studio](https://charlot-lang.dev/studio/).
+JMax 0.1.19 supports macOS 12 or newer on Apple silicon and Intel, and Linux with glibc 2.39 or newer on x86-64 and ARM64. [Windows installers and portable archives](https://github.com/openIE-dev/jmax/releases/tag/v0.1.19) are available separately. To try it in a browser, open [Studio](https://charlot-lang.dev/studio/).
