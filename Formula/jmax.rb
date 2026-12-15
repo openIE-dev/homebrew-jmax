@@ -2,25 +2,25 @@ class Jmax < Formula
   desc "Math-native language and CLI for science, data, and simulation"
   homepage "https://charlot-lang.dev"
   license any_of: ["MIT", "Apache-2.0"]
-  version "0.1.23"
+  version "0.1.24"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/openIE-dev/jmax/releases/download/v#{version}/jmax-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "b71458ee17569eceb9e2f251630875d7a75817f8dadd973b80ccb1040daec9e0"
+      sha256 "07213f47e6eccd8eb4da33c7fa709f00bb357d6e39a9eb471ceffa399fc7e781"
     else
       url "https://github.com/openIE-dev/jmax/releases/download/v#{version}/jmax-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "18c9e70c126cdb6674ef91eb45e0edd58d53695b8ab684f0e7ab4aa04d4f610b"
+      sha256 "6bfa0f52c5f76515fe09d627ac016b3bbe55b80aa924ae70e667d547a65fe53b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/openIE-dev/jmax/releases/download/v#{version}/jmax-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "779855a12de015be91da9680cddbedf992fb2f0217d9434ebf711b798932cfee"
+      sha256 "72f516724295db2418d2db10ef6dc5a42489deab39910f1f0cd62ec825560901"
     else
       url "https://github.com/openIE-dev/jmax/releases/download/v#{version}/jmax-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8f547833f272fd12adbb150656bb2f3f50e2dc33b2b594b1737946799fc79847"
+      sha256 "b1b70d7195e14bd0666bdebe101f7e5f71ba44e7ad1d0f85b1dbadb369389b3a"
     end
   end
 
